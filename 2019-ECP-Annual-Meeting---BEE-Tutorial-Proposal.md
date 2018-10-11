@@ -12,7 +12,7 @@ The deadline for proposal submission is Monday, November 5th, 2018. Decisions ab
 ***
 
 ### Title
-**A Hands-on Introduction to the BEE Workflow Engine**
+**A Hands-on Introduction to the BEE Workflow Engine**  -  Tim
 
 ### Author list
 1. Tim Randles - Los Alamos National Laboratory - trandles@lanl.gov
