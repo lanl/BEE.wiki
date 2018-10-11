@@ -1,0 +1,58 @@
+## Instructions from the submission site
+
+Enter information about your paper. You can make changes until the deadline, but thereafter incomplete submissions will not be considered. The deadline is 5 Nov 2018 11:59pm EST (Monday 5 Nov 2018 9:59pm your time).
+
+This is an invitation for you to submit a proposal for a 60 (1 hr), 90 (1.5 hr), 180 (3 hr), and 360 (6 hr) time slot during the 2019 ECP Annual Meeting for which you or a team you lead would organize and host a session. Tutorials will be scheduled Monday through Thursday. Please list your date preference(s) and/or potential travel conflicts that may have an impact in the schedule of your Tutorial. If you plan to submit or already submitted a Breakout Session too, please mention that in the text box below to avoid scheduling conflicts.
+
+A key goal of the 2019 ECP Annual Meeting is to engage ECP researchers and other stakeholders more deeply with the
+broad range of research and development activities taking place project wide. To this end, in addition to plenary and breakout sessions, the Workshop Organizing Committee invites proposals from the ECP community for Tutorial Sessions on any topic of interest to members of ECP. Proposers should emphasize the relevance of the topic to the ECP community. All proposals will undergo peer review before final consideration by the committee. Eligible to submit proposals are individuals or groups that receive ECP funding, staff from DOE high-performance computing facilities, vendors affiliated with ECP PathForward projects and from those who supply software and tools of interest to members of ECP.
+
+The deadline for proposal submission is Monday, November 5th, 2018. Decisions about acceptance of proposals will be made by Friday, November 30th 2018.
+
+***
+
+### Title
+**A Hands-on Introduction to the BEE Workflow Engine**
+
+### Author list
+1. Tim Randles - Los Alamos National Laboratory - trandles@lanl.gov
+
+### Abstract
+
+### Keywords
+
+* BEE workflows
+* containers
+* cloud
+* high performance computing
+
+### Tutorial Leaders
+1. Tim Randles - Los Alamos National Laboratory - trandles@lanl.gov - HPC Systems Engineer
+
+### Author Bio (200 words max for each author)
+1. Tim Randles has been working in scientific, research, and high performance computing for nearly 2 decades with the last 6 years being at LANL.  His current work is focused on the convergence of the high performance and cloud computing worlds.
+
+### Length (vote for one of the possible values: 1hr, 1.5hr, 3hr, 6hr)
+* 1.5hr - Tim
+
+### Level (vote for one of the possible values: beginner, intermediate, advanced)
+* beginner - Tim
+
+### Date (vote for one of the possible values: Mon 1/14, Tue 1/15, Wed 1/16, Thur 1/17)
+* Tue 1/15 - Tim
+
+### Format and Requested Resources
+By default, all rooms will have a projector, podium, and two hand-held microphones. Please specify if you have additional resource requirements (for example, if this is a panel format, do you require table and chairs in the front of the room?)
+* I have no additional requests - Tim
+
+### PC conflicts (Please state if you have a conflict with the committee members. This includes past advisors and students, people with the same affiliation, and any recent (~2 years) coauthors and collaborators.)
+**Ashley Barker - ORNL * Marta Garcia - ANL * Osni Marques - LBL**
+* I have no conflicts - Tim
+
+***
+
+The submission process also requires the following uploads.  We will link to them once they are produced and added to the BEE_Private repository.
+
+### Submission (PDF, 15MB max)
+
+### Additional Slides or Material from Tutorial (15MB max)
