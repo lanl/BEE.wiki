@@ -43,7 +43,7 @@ The deadline for proposal submission is Monday, November 5th, 2018. Decisions ab
 ### Author Bio (200 words max for each author)
 1. Tim Randles has been working in scientific, research, and high performance computing for nearly 2 decades with the last 6 years being at LANL.  His current work is focused on the convergence of the high performance and cloud computing worlds.
 
-1. Pat Grubel is a postdoctoral research associate in the Co-design Team. She has a background in electrical and computer engineering, future architectures, and performance analysis of task basked runtime systems. Her current interests lie in characterization of task based runtime systems, cloud computing technologies, and benchmarking scientific applications on new architectures.
+1. Pat Grubel is a postdoctoral research associate in the Co-design Team. She has a background in electrical and computer engineering, future architectures, and performance analysis of task basked runtime systems. Her current interests lie in characterization of task based runtime systems, cloud computing technologies, and benchmarking and profiling scientific applications on new architectures.
 
 ### Length (vote for one of the possible values: 1hr, 1.5hr, 3hr, 6hr)
 * 3hr
