@@ -16,6 +16,12 @@ The deadline for proposal submission is Monday, November 5th, 2018. Decisions ab
 
 ### Author list
 1. Tim Randles - Los Alamos National Laboratory - trandles@lanl.gov
+1. Pat Grubal - LANL
+1. Li-Ta (Ollie) Lo - LANL
+1. Qiang Guan - KSU
+1. Paul Bryant - NMC
+1. Jieyang Chen - UCR
+1. Al McPherson - LANL
 
 ### Abstract
 
@@ -28,30 +34,39 @@ The deadline for proposal submission is Monday, November 5th, 2018. Decisions ab
 
 ### Tutorial Leaders
 1. Tim Randles - Los Alamos National Laboratory - trandles@lanl.gov - HPC Systems Engineer
-2. Pat Grubel - Los Alamos National Laboratory - pagrubel@lanl.gov - Postdoctoral Research Associate
+1. Pat Grubel - Los Alamos National Laboratory - pagrubel@lanl.gov - Postdoctoral Research Associate
+1. Li-Ta (Ollie) Lo
+1. Paul Bryant
+1. Qiang Guan
+1. Jieyang Chen
 
 ### Author Bio (200 words max for each author)
 1. Tim Randles has been working in scientific, research, and high performance computing for nearly 2 decades with the last 6 years being at LANL.  His current work is focused on the convergence of the high performance and cloud computing worlds.
 
-2. Pat Grubel is a postdoctoral research associate in the Co-design Team. She has a background in electrical and computer engineering, future architectures, and performance analysis of task basked runtime systems. Her current interests lie in characterization of task based runtime systems, cloud computing technologies, and benchmarking scientific applications on new architectures.
+1. Pat Grubel is a postdoctoral research associate in the Co-design Team. She has a background in electrical and computer engineering, future architectures, and performance analysis of task basked runtime systems. Her current interests lie in characterization of task based runtime systems, cloud computing technologies, and benchmarking scientific applications on new architectures.
 
 ### Length (vote for one of the possible values: 1hr, 1.5hr, 3hr, 6hr)
-* 1.5hr - Tim
+* 3hr
 
 ### Level (vote for one of the possible values: beginner, intermediate, advanced)
-* beginner - Tim
+* beginner
 
 ### Date (vote for one of the possible values: Mon 1/14, Tue 1/15, Wed 1/16, Thur 1/17)
-* Tue 1/15 - Tim
+* Mon-Thur is fine
 
 
 ### Format and Requested Resources
 By default, all rooms will have a projector, podium, and two hand-held microphones. Please specify if you have additional resource requirements (for example, if this is a panel format, do you require table and chairs in the front of the room?)
-* I have no additional requests - Tim
+* A table and several chairs at the front would be useful but not required.
+* water and glasses
+* good wireless networking - this is a hands-on tutorial
+* Please do not put this tutorial in conflict with any containers tutorial
 
 ### PC conflicts (Please state if you have a conflict with the committee members. This includes past advisors and students, people with the same affiliation, and any recent (~2 years) coauthors and collaborators.)
 **Ashley Barker - ORNL * Marta Garcia - ANL * Osni Marques - LBL**
 * I have no conflicts - Tim
+* No conflicts - Ollie
+* No conflicts - Pat
 
 ***
 
