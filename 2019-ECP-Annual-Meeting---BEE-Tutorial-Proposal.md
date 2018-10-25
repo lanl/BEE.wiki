@@ -13,7 +13,8 @@ The deadline for proposal submission is Monday, November 5th, 2018. Decisions ab
 
 ### Title
 **A Hands-on Introduction to the BEE Workflow Engine**  -  Tim
-** Would adding "using Containerized Images" make it too long? - Pat
+
+Would adding "using Containerized Images" make it too long? - Pat
 
 ### Author list (alphabetical)
 1. Paul Bryant - New Mexico Consortium - pbryant@newmexicoconsortium.org
