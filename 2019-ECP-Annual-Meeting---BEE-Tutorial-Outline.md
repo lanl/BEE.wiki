@@ -29,6 +29,7 @@ Tutorial Outline
   * Hands-on
     * BLAST?
     * something trivially easy to do
+    * something in coordination with IDEAS project?
 
 * ## BEEswarm
   * Present details
