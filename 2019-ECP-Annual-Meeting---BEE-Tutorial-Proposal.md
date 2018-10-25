@@ -14,14 +14,14 @@ The deadline for proposal submission is Monday, November 5th, 2018. Decisions ab
 ### Title
 **A Hands-on Introduction to the BEE Workflow Engine**  -  Tim
 
-### Author list
+### Author list (alphabetical)
+1. Paul Bryant - New Mexico Consortium - pbryant@newmexicoconsortium.org
+1. Jieyang Chen - University of California Riverside - jchen098@ucr.edu
+1. Pat Grubel - Los Alamos National Laboratory - pagrubel@lanl.gov
+1. Qiang Guan - Kent State University - qguan@kent.edu
+1. Li-Ta (Ollie) Lo - Los Alamos National Laboratory - ollie@lanl.gov
+1. Al McPherson - Los Alamos National Laboratory - mcpherson@lanl.gov
 1. Tim Randles - Los Alamos National Laboratory - trandles@lanl.gov
-1. Pat Grubal - LANL
-1. Li-Ta (Ollie) Lo - LANL
-1. Qiang Guan - KSU
-1. Paul Bryant - NMC
-1. Jieyang Chen - UCR
-1. Al McPherson - LANL
 
 ### Abstract
 
@@ -33,12 +33,12 @@ The deadline for proposal submission is Monday, November 5th, 2018. Decisions ab
 * high performance computing
 
 ### Tutorial Leaders
-1. Tim Randles - Los Alamos National Laboratory - trandles@lanl.gov - HPC Systems Engineer
+1. Paul Bryant - New Mexico Consortium - pbryant@newmexicoconsortium.org
+1. Jieyang Chen - University of California Riverside - jchen098@ucr.edu
 1. Pat Grubel - Los Alamos National Laboratory - pagrubel@lanl.gov - Postdoctoral Research Associate
-1. Li-Ta (Ollie) Lo
-1. Paul Bryant
-1. Qiang Guan
-1. Jieyang Chen
+1. Qiang Guan - Kent State University - qguan@kent.edu
+1. Li-Ta (Ollie) Lo - Los Alamos National Laboratory - ollie@lanl.gov
+1. Tim Randles - Los Alamos National Laboratory - trandles@lanl.gov - HPC Systems Engineer
 
 ### Author Bio (200 words max for each author)
 1. Tim Randles has been working in scientific, research, and high performance computing for nearly 2 decades with the last 6 years being at LANL.  His current work is focused on the convergence of the high performance and cloud computing worlds.
