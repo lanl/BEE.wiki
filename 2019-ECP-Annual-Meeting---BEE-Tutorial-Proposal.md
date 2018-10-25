@@ -64,7 +64,7 @@ By default, all rooms will have a projector, podium, and two hand-held microphon
 
 ### PC conflicts (Please state if you have a conflict with the committee members. This includes past advisors and students, people with the same affiliation, and any recent (~2 years) coauthors and collaborators.)
 **Ashley Barker - ORNL * Marta Garcia - ANL * Osni Marques - LBL**
-* I have no conflicts - Tim
+* No conflicts - Tim
 * No conflicts - Ollie
 * No conflicts - Pat
 
