@@ -22,7 +22,7 @@ Would adding "using Containerized Images" make it too long? - Pat
 1. Pat Grubel - Los Alamos National Laboratory - pagrubel@lanl.gov
 1. Qiang Guan - Kent State University - qguan@kent.edu
 1. Li-Ta (Ollie) Lo - Los Alamos National Laboratory - ollie@lanl.gov
-1. Al McPherson - Los Alamos National Laboratory - mcpherson@lanl.gov
+1. Allen McPherson - Los Alamos National Laboratory - mcpherson@lanl.gov
 1. Tim Randles - Los Alamos National Laboratory - trandles@lanl.gov
 
 ### Abstract
@@ -48,6 +48,8 @@ Would adding "using Containerized Images" make it too long? - Pat
 1. Pat Grubel is a postdoctoral research associate in the Co-design Team. She has a background in electrical and computer engineering, future architectures, and performance analysis of task basked runtime systems. Her current interests lie in characterization of task based runtime systems, cloud computing technologies, and benchmarking and profiling scientific applications on new architectures.
 
 1. Qiang Guan is an assistant professor at department of computer science of Kent State University. He was a computer scientist in Los Alamos National Laboratory. His research interests are HPC resilience, HPC cloud convergence, Deep Learning Visualization. 
+
+1. Allen McPherson is an Associate Staff Member at Los Alamos. Over is 39-year career (11 at Boeing, 28 at LANL) he has worked in scientific visualization, high performance computing, and application co-design. His current technical interest is the application of cloud computing to HPC.
 
 ### Length (vote for one of the possible values: 1hr, 1.5hr, 3hr, 6hr)
 * 3hr
