@@ -47,6 +47,8 @@ Would adding "using Containerized Images" make it too long? - Pat
 
 1. Pat Grubel is a postdoctoral research associate in the Co-design Team. She has a background in electrical and computer engineering, future architectures, and performance analysis of task basked runtime systems. Her current interests lie in characterization of task based runtime systems, cloud computing technologies, and benchmarking and profiling scientific applications on new architectures.
 
+1. Qiang Guan is an assistant professor at department of computer science of Kent State University. He was a computer scientist in Los Alamos National Laboratory. His research interests are HPC resilience, HPC cloud convergence, Deep Learning Visualization. 
+
 ### Length (vote for one of the possible values: 1hr, 1.5hr, 3hr, 6hr)
 * 3hr
 
@@ -70,6 +72,7 @@ By default, all rooms will have a projector, podium, and two hand-held microphon
 * No conflicts - Ollie
 * No conflicts - Pat
 * No conflicts - Paul
+* No conflicts - Qiang
 
 ***
 
