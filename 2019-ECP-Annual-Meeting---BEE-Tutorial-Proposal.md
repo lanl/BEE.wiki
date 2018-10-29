@@ -16,6 +16,8 @@ The deadline for proposal submission is Monday, November 5th, 2018. Decisions ab
 
 Would adding "using Containerized Images" make it too long? - Pat
 
+BEE Containerized Application Workflows?? - Al
+
 ### Author list (alphabetical)
 1. Paul Bryant - New Mexico Consortium - pbryant@newmexicoconsortium.org
 1. Jieyang Chen - University of California Riverside - jchen098@ucr.edu
