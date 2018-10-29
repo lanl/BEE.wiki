@@ -53,6 +53,8 @@ BEE Containerized Application Workflows?? - Al
 
 1. Allen McPherson is an Associate Staff Member at Los Alamos. Over is 39-year career (11 at Boeing, 28 at LANL) he has worked in scientific visualization, high performance computing, and application co-design. His current technical interest is the application of cloud computing to HPC.
 
+1. Li-Ta Lo is currently a computer scientist with the Data Science at Scale team of Los Alamos National Laboratory. His research interests include data science, large-scale visualization and analysis, data-parallel programming and software engineering for scientific computing. 
+
 ### Length (vote for one of the possible values: 1hr, 1.5hr, 3hr, 6hr)
 * 3hr
 
