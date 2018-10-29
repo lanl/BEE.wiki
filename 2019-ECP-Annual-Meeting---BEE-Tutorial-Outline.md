@@ -11,6 +11,7 @@ Tutorial Outline
 
 * ### start break (15 mins)
 * Get everyone on their VM
+  * Outline hardware/software requirements in advance to potential attendees.
   * pass out credentials
   * walk room and make sure everyone can log into their VM
 * ### end break
