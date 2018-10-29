@@ -69,6 +69,7 @@ By default, all rooms will have a projector, podium, and two hand-held microphon
 * No conflicts - Tim
 * No conflicts - Ollie
 * No conflicts - Pat
+* No conflicts - Paul
 
 ***
 
