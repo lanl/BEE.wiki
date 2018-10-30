@@ -55,6 +55,8 @@ BEE Containerized Application Workflows?? - Al
 
 1. Li-Ta Lo is currently a computer scientist with the Data Science at Scale team of Los Alamos National Laboratory. His research interests include data science, large-scale visualization and analysis, data-parallel programming and software engineering for scientific computing. 
 
+1. Jieyang Chen is currently a Ph.D. candidate of Department of Computer Science & Engineering at University of California, Riverside. His research interests are GPU computing, numerical linear algebra computation, HPC-cloud workflow systems.
+
 ### Length (vote for one of the possible values: 1hr, 1.5hr, 3hr, 6hr)
 * 3hr
 
