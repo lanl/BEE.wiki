@@ -12,11 +12,7 @@ The deadline for proposal submission is Monday, November 5th, 2018. Decisions ab
 ***
 
 ### Title
-**A Hands-on Introduction to the BEE Workflow Engine**  -  Tim
-
-Would adding "using Containerized Images" make it too long? - Pat
-
-BEE Containerized Application Workflows?? - Al
+**An Introduction to BEE Containerized Application Workflows **
 
 ### Author list (alphabetical)
 1. Paul Bryant - New Mexico Consortium - pbryant@newmexicoconsortium.org
@@ -28,6 +24,12 @@ BEE Containerized Application Workflows?? - Al
 1. Tim Randles - Los Alamos National Laboratory - trandles@lanl.gov
 
 ### Abstract
+Our tutorial will present an overview of LANL's BEE Containerized Workflow framework and provide hands-on experience.
+
+* explain BEE (1 or 2 sentences)
+* Charliecloud
+* AWS
+
 
 ### Keywords
 
@@ -37,11 +39,11 @@ BEE Containerized Application Workflows?? - Al
 * high performance computing
 
 ### Tutorial Leaders
-1. Paul Bryant - New Mexico Consortium - pbryant@newmexicoconsortium.org
-1. Jieyang Chen - University of California Riverside - jchen098@ucr.edu
+1. Paul Bryant - New Mexico Consortium - pbryant@newmexicoconsortium.org - Software Integration Developer
+1. Jieyang Chen - University of California, Riverside - jchen098@ucr.edu - PhD Candidate
 1. Pat Grubel - Los Alamos National Laboratory - pagrubel@lanl.gov - Postdoctoral Research Associate
-1. Qiang Guan - Kent State University - qguan@kent.edu
-1. Li-Ta (Ollie) Lo - Los Alamos National Laboratory - ollie@lanl.gov
+1. Qiang Guan - Kent State University - qguan@kent.edu - Assistant Professor of Computer Science
+1. Li-Ta (Ollie) Lo - Los Alamos National Laboratory - ollie@lanl.gov - Computer Scientist
 1. Tim Randles - Los Alamos National Laboratory - trandles@lanl.gov - HPC Systems Engineer
 
 ### Author Bio (200 words max for each author)
