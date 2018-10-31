@@ -1,39 +1,47 @@
 Tutorial Outline
 
 * ## Introduction to BEE (30 mins)
-  * Philosophy
-  * Overview of framework
+  * Philosophy (Why)
+  * Overview of framework (What/How)
     * launcher
     * flows
     * swarm
-  * VERY QUICK intro to running an HPC MPI job and doing the same using a container
-    * video-based demos
+  * Video of setup-simulation-visualization
 
 * ### start break (15 mins)
 * Get everyone on their VM
-  * Outline hardware/software requirements in advance to potential attendees.
   * pass out credentials
   * walk room and make sure everyone can log into their VM
 * ### end break
 
-* ## BEEfile - BEElauncher
+* ## BEEfile - BEElauncher/orchestrator
   * Present details
+    * architecture
   * Demo
+    * BEEfile task portability
+      * run MPI-PI using Charliecloud and BEE on multiple platforms
+        * HPC clusters at LANL (fog and gadget)
   * Hands-on
-    
+    * step-by-step running MPI-PI using Charliecloud w/o BEE
+    * write your own bee file
+      * Charliecloud container runtime with MPI-PI
+    * run the task
+
 * break (15 mins)
 
-* ## BEEflow - BEEorchestrator
+* ## BEEflow - BEEcomposer - BEEorchestrator
   * Present details
+    * architecture
   * Demo
-    * Jieyang in-situ vid (FleCSALE)
+    * Jieyang in-situ vid (FleCSALE & BLAST)
+    * Setup/FleCSALE/viz on fog
   * Hands-on
-    * BLAST?
+    * BLAST configure to run quicker (4 or 5 mins)
     * something trivially easy to do
-    * something in coordination with IDEAS project?
 
 * ## BEEswarm
   * Present details
     * tie in to ECP CI project
   * Demo
+    * video of BEEswarm running on Chameleon
   * NO Hands-on
