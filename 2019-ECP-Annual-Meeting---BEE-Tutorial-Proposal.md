@@ -59,6 +59,8 @@ Our tutorial will present an overview of LANL's BEE Containerized Workflow frame
 
 1. Jieyang Chen is currently a Ph.D. candidate of Department of Computer Science & Engineering at University of California, Riverside. His research interests are GPU computing, numerical linear algebra computation, HPC-cloud workflow systems.
 
+1. Paul Bryant is currently a Software Integration Developer at the New Mexico Consortium and a recent graduate of Kent State University. His technology interests include cloud computing, containerization, and continuous integration efforts in high performance computing 
+
 ### Length (vote for one of the possible values: 1hr, 1.5hr, 3hr, 6hr)
 * 3hr
 
