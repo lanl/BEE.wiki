@@ -17,7 +17,7 @@ The deadline for proposal submission is Monday, November 5th, 2018. Decisions ab
 ### Author list (alphabetical)
 1. Paul Bryant - New Mexico Consortium - pbryant@newmexicoconsortium.org
 1. Jieyang Chen - University of California Riverside - jchen098@ucr.edu
-1. Pat Grubel - Los Alamos National Laboratory - pagrubel@lanl.gov
+1. Patricia Grubel - Los Alamos National Laboratory - pagrubel@lanl.gov
 1. Qiang Guan - Kent State University - qguan@kent.edu
 1. Li-Ta (Ollie) Lo - Los Alamos National Laboratory - ollie@lanl.gov
 1. Allen McPherson - Los Alamos National Laboratory - mcpherson@lanl.gov
@@ -51,7 +51,7 @@ Attendees will need to bring a laptop with an ssh client in order to participate
 
 1. Qiang Guan is an assistant professor at department of computer science of Kent State University. He was a computer scientist in Los Alamos National Laboratory. His research interests are HPC resilience, HPC cloud convergence, Deep Learning Visualization. 
 
-1. Allen McPherson is an Associate Staff Member at Los Alamos. Over is 39-year career (11 at Boeing, 28 at LANL) he has worked in scientific visualization, high performance computing, and application co-design. His current technical interest is the application of cloud computing to HPC.
+1. Allen McPherson is an Associate Staff Member at Los Alamos. Over his 39-year career (11 at Boeing, 28 at LANL) he has worked in scientific visualization, high performance computing, and application co-design. His current technical interest is the application of cloud computing to HPC.
 
 1. Li-Ta Lo is currently a computer scientist with the Data Science at Scale team of Los Alamos National Laboratory. His research interests include data science, large-scale visualization and analysis, data-parallel programming and software engineering for scientific computing. 
 
