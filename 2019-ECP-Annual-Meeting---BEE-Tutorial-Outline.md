@@ -14,7 +14,7 @@ Tutorial Outline
   * walk room and make sure everyone can log into their VM
 * ### end break
 
-* ## BEEfile - BEElauncher/orchestrator
+* ## BEEfile - BEElauncher/orchestrator (45 min)
   * Present details
     * architecture
   * Demo
@@ -29,7 +29,7 @@ Tutorial Outline
 
 * break (15 mins)
 
-* ## BEEflow - BEEcomposer - BEEorchestrator
+* ## BEEflow - BEEcomposer - BEEorchestrator (45 min)
   * Present details
     * architecture
   * Demo
@@ -39,7 +39,7 @@ Tutorial Outline
     * BLAST configure to run quicker (4 or 5 mins)
     * something trivially easy to do
 
-* ## BEEswarm
+* ## BEEswarm (30 min)
   * Present details
     * tie in to ECP CI project
   * Demo
