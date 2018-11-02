@@ -37,7 +37,7 @@ Tutorial Outline
     * Setup/FleCSALE/viz on fog
   * Hands-on
     * BLAST configure to run quicker (4 or 5 mins)
-    * something trivially easy to do
+    * something trivially easy to do (TBD)
 
 * ## BEEswarm (30 min)
   * Present details
