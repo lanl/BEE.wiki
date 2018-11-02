@@ -24,11 +24,9 @@ The deadline for proposal submission is Monday, November 5th, 2018. Decisions ab
 1. Tim Randles - Los Alamos National Laboratory - trandles@lanl.gov
 
 ### Abstract
-Our tutorial will present an overview of LANL's BEE Containerized Workflow framework and provide hands-on experience.
+Linux container technologies such as Docker and Charliecloud bring great benefits to the application development, build, and deployment process.  While cloud platforms already widely support containers, HPC systems still have non-uniform support of container technologies. In this tutorial we present the Build and Execution Environment (BEE) runtime framework. BEE allows users to run their containerized HPC application workflows across both HPC and cloud platforms without modification, providing excellent reuse and portability. This session will introduce attendees to the major BEE framework components through presentations and demos, as well as give them hands-on experience.
 
-* explain BEE (1 or 2 sentences)
-* Charliecloud
-* AWS
+Attendees will need to bring a laptop with an ssh client in order to participate in the hands-on exercises.
 
 
 ### Keywords
