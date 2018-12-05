@@ -30,7 +30,7 @@ Tutorial Outline
 * break (15 mins)
 
 * ## BEEflow - BEEcomposer - BEEorchestrator (45 min)
-  * Present details
+  * Present details - Ollie slides from Vienna
     * architecture
   * Demo
     * Jieyang in-situ vid (FleCSALE & BLAST)
