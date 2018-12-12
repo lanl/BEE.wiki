@@ -3,8 +3,8 @@ Applications to containerize and use for the hands-on exercises.  Edit and repla
 
 - [ ] Done   **FleCSALE** - (pull from public dockerhub)
 - [ ] Done   **VPIC** - volunteer
-- [ ] Done   **LAMMPS** - volunteer
-- [ ] Done   **BLAST** - volunteer
+- [ ] Done   **LAMMPS** - volunteer 
+- [ ] Done   **BLAST** - Pat
 - [ ] Done   **VASP** - Al
 - [ ] Done   **MPI Hello World** - Tim
 - [ ] Done   **MPI-PI** - Tim
