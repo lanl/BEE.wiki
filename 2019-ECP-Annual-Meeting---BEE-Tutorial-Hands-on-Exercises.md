@@ -2,9 +2,9 @@ Applications to containerize and use for the hands-on exercises.  Edit and repla
 
 
 - [ ] Done   **FleCSALE** - (pull from public dockerhub)
-- [ ] Done   **VPIC** - volunteer
-- [ ] Done   **LAMMPS** - volunteer 
+- [x] Done   **VPIC** - PULLED FROM BEELANL DOCKERHUB
+- [x] Done   **LAMMPS** - PULLED FROM BEELANL DOCKERHUB
 - [ ] Done   **BLAST** - Pat
-- [ ] Done   **VASP** - Al
+- [ ] Done   **VASP** - WITHDRAWN
 - [ ] Done   **MPI Hello World** - Tim
 - [ ] Done   **MPI-PI** - Tim
