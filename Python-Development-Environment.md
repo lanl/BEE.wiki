@@ -8,13 +8,20 @@
 
 # Initial Setup
 
-Assuming that `pipenv` couldn't be installed by Homebrew you'll need to install it locally using Pip:
+Assuming that `pipenv` couldn't be installed by Homebrew you'll need to install it locally (`--user`) using Pip:
 
 ```sh
 > pip3 install pipenv --user
 ```
 
-You'll need to be careful here. Depending on how you installed Python 3, this command will install `pipenv` but it may not end up in your `PATH`. If that's the case, you'll see a message telling you where it is and that you should put it in your `PATH`. Do so.
+You'll need to be careful here. Depending on how you installed Python 3, this command will install `pipenv` but it may not end up in your `PATH` (because it's a binary or script). If that's the case, you'll see a message telling you where it is and that you should put it in your `PATH`. This may be the best approach. In your shell's startup file:
+
+```sh
+# So we can find xxx binaries or scripts installed with pip3 install xxx --user
+# Assumes we have Python installed as python3
+export PY_USER_BIN=$(python3 -c 'import site; print(site.USER_BASE + "/bin")')
+export PATH=$PY_USER_BIN:$PATH
+```
 
 Now you can create your initial environment:
 
