@@ -1,0 +1,41 @@
+# Assumptions
+
+* BEE selects Python 3.7 (?) as minimum supported version.
+* We don't need multiple versions of Python 3 on our development machines. Testing against Python versions should happen in our CI/CD environment. So, no need for `pyenv`.
+* Those of us on Macs may have a problem with Homebrew and so can't rely on that.
+* In any case, we must have Python 3.7+ (`python3`) installed _somewhere_ on our development machines. That comes with `pip3` and the `venv` module (which is probably required by `pipenv`). How you get this installed on a Mac without a working Homebrew is an exercise for the user.
+* BEE will use `pipenv` to manage a virtual development environment and our dev/prod Python package requirements.
+
+# Initial Setup
+
+Assuming that `pipenv` couldn't be installed by Homebrew you'll need to install it locally using Pip:
+
+```sh
+> pip3 install pipenv --user
+```
+
+You'll need to be careful here. Depending on how you installed Python 3, this command will install `pipenv` but it may not end up in your `PATH`. If that's the case, you'll see a message telling you where it is and that you should put it in your `PATH`. Do so.
+
+Now you can create your initial environment:
+
+```sh
+> pipenv --three      # or /path/to/pipenv if you don't want to put it in your PATH
+```
+
+This will create the starting environment using the most recent version of Python 3 that is **already installed on your system**. `pipenv` will not download and install Python for you. Now you can activate the new environment and work in a shell there:
+
+```sh
+> pipenv shell        # or /path/to/pipenv if you don't want to put it in your PATH
+(envdir) > 
+```
+
+**ADD PIPENV INSTALL DEV/PROD INSTRUCTIONS HERE**
+
+When finished, exit the environment shell:
+
+```sh
+(envdir) > exit
+>
+```
+
+
