@@ -23,6 +23,13 @@ export PY_USER_BIN=$(python3 -c 'import site; print(site.USER_BASE + "/bin")')
 export PATH=$PY_USER_BIN:$PATH
 ```
 
+By default, `pipenv` creates the project's virtual environment in a centralized location (e.g. ~/.local/share/virtualenvs/) and maps that to the project's directory. It may be preferable to locate the virtual environment with the project (in case you change directory names). Setting `PIPENV_VENV_IN_PROJECT=1` in you shell startup file will force `pipenv` to place the environment in the projects's directory as a `.venv` directory.
+
+```sh
+# So pipenv puts virtual environment directory in project directory.
+export PIPENV_VENV_IN_PROJECT=1
+```
+
 Now you can create your initial environment:
 
 ```sh
