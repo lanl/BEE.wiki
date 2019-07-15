@@ -1,6 +1,8 @@
 # Assumptions
 
 * BEE selects Python 3.6.8 as minimum supported version.
+  Note some of the following instructions are for Python 3.7 but the team 
+ 
 * We don't need multiple versions of Python 3 on our development machines. Testing against Python versions should happen in our CI/CD environment. So, no need for `pyenv`.
 * Those of us on Macs may have a problem with Homebrew and so can't rely on that.
 * In any case, we must have Python 3.7+ (`python3`) installed _somewhere_ on our development machines (and on your `PATH`). That comes with `pip3` and the `venv` module (which is probably required by `pipenv`). How you get this installed on a Mac without a working Homebrew is an exercise for the user.
