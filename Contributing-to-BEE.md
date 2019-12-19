@@ -1,0 +1,1 @@
+Contributions to BEE are accepted as pull requests. You'll need to fork the BEE repository, create your bug/feature branch (we don't develop on the `master` branch), and submit a pull request with the `master` branch as the target. Outlined below are the steps necessary to employ this workflow.
