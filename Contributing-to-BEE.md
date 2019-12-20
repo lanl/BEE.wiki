@@ -10,7 +10,7 @@ Contributions to BEE are accepted as pull requests. You'll need to fork the BEE 
 
 1. Add an upstream remote reference to your personal repo:
 ```sh
-> git remote add upstream git@github.com:your_user_name/BEE_Private.git
+> git remote add upstream git@github.com:lanl/BEE_Private.git
 > git remote -v
 ```
 
