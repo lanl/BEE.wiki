@@ -6,7 +6,7 @@ Contributions to BEE are accepted as pull requests. You'll need to fork the BEE 
 
 - Clone your forked repository and `cd BEE_Private`.
 
-- Make sure to set your Git configuration locally if you don't have it set locally (e.g. `git config -local user.email ...`).
+- Make sure to set your Git configuration locally if you don't have it set locally (e.g. `git config --local user.email ...`).
 
 - Add an upstream remote reference to your personal repo:
 ```sh
