@@ -16,7 +16,15 @@ A BEE workflow is a DAG (currently implemented in Neo4j) that represents a workf
 * `inputs`: array of inputs to task
 * `outputs`: array of outputs of task
 * `state`: state of task during execution of workflow
-    - Still designing, but may be one of `WAITING`, `READY`, `SUBMITTED`, `RUNNING`, `ABORTED`, `CRASHED`, `ZOMBIE`, or `COMPLETE`. This may end up being its own node with a task having a `:HAS_STATE` relationship.
+    - Still designing, but may be one of:
+        - `WAITING`: These tasks are in the database and are waiting for the tasks that they are dependent on to `COMPLETE`
+        - `READY`: These tasks are ready to be executed (sent to the task manager). The tasks they depend on are `COMPLETE` so al their inputs are available.
+        - `SUBMITTED`: These tasks have been sent to to the task manager but we don't know that they're actually `RUNNING` until we hear that from the task manager.
+        - `RUNNING`: The task is actively executing on the machine. The task manager told us that this is true.
+        - `ABORTED`: The task has stopped because it was told to by the user or other entity. The task is not `COMPLETE` and tasks that depend on it can not be run (we can't assume all of its outputs were successfully created). The task manager tells us that the task was `ABORTED`.
+        - `CRASHED`: An abnormal termination. In other respects it's the same as `ABORTED`.
+        - `ZOMBIE`: We may use this to indicate an unknown state after a system crash or loss of connection to the task manager. Maybe.
+        - `COMPLETE`: The task has successfully completed execution and all of its outputs have been produced. Its dependent tasks may no be set to `READY`.
 * `:DEPENDS_ON`: relationship(s) to `:Task`s that must complete before this task can run
     - This relationship has no properties
 * `:HAS_METADATA`: relationship to `:TaskMetadata` for this task
