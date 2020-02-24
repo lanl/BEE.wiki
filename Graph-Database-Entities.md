@@ -15,6 +15,8 @@ A BEE workflow is a DAG (currently implemented in Neo4j) that represents a workf
 * `command`: command (and parameters) to be executed
 * `inputs`: array of inputs to task
 * `outputs`: array of outputs of task
+* `state`: state of task during execution of workflow
+    - Still designing, but may be one of `WAITING`, `READY`, `SUBMITTED`, `RUNNING`, `ABORTED`, `CRASHED`, `ZOMBIE`, or `COMPLETE`. This may end up being its own node with a task having a `:HAS_STATE` relationship.
 * `:DEPENDS_ON`: relationship(s) to `:Task`s that must complete before this task can run
     - This relationship has no properties
 * `:HAS_METADATA`: relationship to `:TaskMetadata` for this task
