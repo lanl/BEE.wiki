@@ -1,0 +1,62 @@
+## DRAFT: Preliminary Design
+
+### Basics
+
+A Neo4j graph consists of nodes and relationships. Nodes can have labels (e.g. `:Label`) and properties (name value pairs like `name = "Pat"`). Relationships have a type (e.g. `:DEPENDS_ON`) and properties. Property values can be `number`, `string`, `boolean`, spatial (only `Point`), temporal (e.g. `Time`, `Date`, `Duration`), or composite types of the previous types (e.g. lists and maps).
+
+### BEE Workflow Graph Entities
+
+A BEE workflow is a DAG (currently implemented in Neo4j) that represents a workflow originally specified in a CWL (Common Workflow Language) file. The fundamental structure of the workflow is based on `Task` nodes and `DEPENDS_ON` relationships. There are other nodes and relationships that are used to represent other properties of the workflow such as `Metadata`, `Requirements`, `Hints`, `REQUIRES`, etc. BEE's nodes, relationships, and properties are documented below.
+
+### `:Task`
+
+* `task_id`: unique ID for every task in workflow
+* `name`: name of task as a string
+* `command`: command (and parameters) to be executed
+* `inputs`: array of inputs to task
+* `outputs`: array of outputs of task
+* `:DEPENDS_ON`: relationship(s) to `:Task`s that must complete before this task can run
+    - This relationship has no properties
+* `:HAS_METADATA`: relationship to `:TaskMetadata` for this task
+    - This relationship has no properties
+* `:HAS_REQUIREMENTS`: relationship to `:TaskRequirements` (must have) for this task
+    - This relationship has no properties
+* `:HAS_HINTS`: relationship to `:TaskHints` (may have) for this task
+    - This relationship has no properties
+
+#### `:TaskMedatata`, `:Metadata`
+
+`:TaskMetadata` is also labelled as `:Metadata`. This is so that we can easily search the database for all metadata nodes (e.g. `:TaskMetadata`, `:WorkflowMetadata`).
+
+#### `:TaskRequirements`, `:Requirements`
+
+`:TaskRequirements` is also labelled as `:Requirements`. This is so that we can easily search the database for all requirements nodes (e.g. `:TaskRequirements`, `:WorkflowRequirements`).
+
+#### `:TaskHints`, `:Hints`
+
+`:TaskHints` is also labelled as `:Hints`. This is so that we can easily search the database for all hint nodes (e.g. `:TaskHints`, `:WorkflowHints`).
+
+### `:Workflow`
+
+* `workflow_id`: unique ID for the **single** workflow in this database
+* `name`: name of workflow as a string
+* `inputs`: array of inputs to workflow
+* `outputs`: array of outputs of workflow
+* `:HAS_METADATA`: relationship to `:WorkflowMetadata` for this workflow
+    - This relationship has no properties
+* `:HAS_REQUIREMENTS`: relationship to `:WorkflowRequirements` (must have) for this workflow
+    - This relationship has no properties
+* `:HAS_HINTS`: relationship to `:WorkflowHints` (may have) for this workflow
+    - This relationship has no properties
+
+#### `:WorkflowMedatata`, `:Metadata`
+
+`:WorkflowMetadata` is also labelled as `:Metadata`. This is so that we can easily search the database for all metadata nodes (e.g. `:TaskMetadata`, `:WorkflowMetadata`).
+
+#### `:WorkflowRequirements`, `:Requirements`
+
+`:WorkflowRequirements` is also labelled as `:Requirements`. This is so that we can easily search the database for all requirements nodes (e.g. `:TaskRequirements`, `:WorkflowRequirements`).
+
+#### `:WorkflowHints`, `:Hints`
+
+`:WorkflowHints` is also labelled as `:Hints`. This is so that we can easily search the database for all hint nodes (e.g. `:TaskHints`, `:WorkflowHints`).
