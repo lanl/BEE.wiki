@@ -23,8 +23,8 @@ A BEE workflow is a DAG (currently implemented in Neo4j) that represents a workf
         - `SUBMIT_FAIL`: The task manager attempted to submit a job for this task but there was a failure.
         - `PENDING`: The task has been submitted and the ensuing job is pending execution on the machine, message via task manager.
         - `RUNNING`: The task is actively executing on the machine. The task manager told us that this is true.
-        - `ABORTED`: The task has stopped because it was told to by the user or other entity. The task is not `COMPLETE` and tasks that depend on it can not be run (we can't assume all of its outputs were successfully created). The task manager tells us that the task was `ABORTED`.
-        - `CRASHED`: An abnormal termination. In other respects it's the same as `ABORTED`.
+        - `CANCELLED`: The task has stopped because it was told to by the user or other entity. The task is not `COMPLETE` and tasks that depend on it can not be run (we can't assume all of its outputs were successfully created). The task manager tells us that the task was `CANCELLED`.
+        - `CRASHED`: An abnormal termination. In other respects it's the same as `CANCELLED`.
         - `ZOMBIE`: We may use this to indicate an unknown state after a system crash or loss of connection to the task manager. Maybe.
         - `COMPLETE`: The task has successfully completed execution and all of its outputs have been produced. Its dependent tasks may now be set to `READY`.
 * `:DEPENDS_ON`: relationship(s) to `:Task`s that must complete before this task can run
