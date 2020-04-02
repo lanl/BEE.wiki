@@ -54,6 +54,14 @@ A BEE workflow is a DAG (currently implemented in Neo4j) that represents a workf
 * `name`: name of workflow as a string
 * `inputs`: array of inputs to workflow
 * `outputs`: array of outputs of workflow
+* `state`: state of entire workflow
+    - Still designing, but may be one of:
+        - `WAITING`: The workflow has been loaded into the database and is waiting to be started.
+        - `RUNNING`: The actively is actively executing on the machine.
+        - `CANCELLED`: The task has stopped because it was told to by the user or other entity. Examine the tasks in the database to determine their individual status.
+        - `CRASHED`: An abnormal termination. In other respects it's the same as `CANCELLED`.
+        - `ZOMBIE`: We may use this to indicate an unknown state after a system crash or loss of connection to other parts of the system (client, task manager, etc.)
+        - `COMPLETE`: The workflow has successfully completed execution and all of its outputs have been produced.
 * `:HAS_METADATA`: relationship to `:WorkflowMetadata` for this workflow
     - This relationship has no properties
 * `:HAS_REQUIREMENTS`: relationship to `:WorkflowRequirements` (must have) for this workflow
