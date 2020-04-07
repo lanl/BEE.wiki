@@ -1,9 +1,12 @@
-### Wednesday, April 8, 2020
+### [Wednesday, April 8, 2020](#20200408)
 **Attendees** - 
 
 **Agenda**
   1. discuss CWL and container support
   1. TaskManager design for modular support of container runtimes and resource managers
+  1. discuss proposed FY21 ECP P6 Activites
+      * BEE- FY21 P6-1 Develop the ability to archive, clone, and re-run workflows (start 10/01/20, due 3/31/21)
+      * BEE- FY21 P6-2 Run BEE jobs on private cloud infrastructure (due 9/31/21)
 
 ***
 
