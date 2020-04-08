@@ -47,7 +47,7 @@
       * next use case CWL example
           * maybe BLAST workflow again
           * keep scope of parsing to HPC use cases, not "generic everything CWL"
-          * Do srudin VASP workflow (parameter study) (issue #66)
+          * Do srudin VASP workflow (parameter study) [#66](https://github.com/lanl/BEE_Private/issues/66)
 
 **Action Items**
   1. Tim - get VASP containers that work with Charliecloud (Power9, x86_64)
