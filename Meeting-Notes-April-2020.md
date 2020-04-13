@@ -1,3 +1,34 @@
+### [Monday, April 13, 2020](#20200413)
+**Attendees** - Pat Grubel (pagrubel), Al McPherson (mcpherson), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
+
+**Agenda**
+
+**PR Review**
+  1. NONE
+
+**Issue Review**
+  1. NONE
+
+**Discussion**
+  1. Thoughts on FY21 cloud milestone
+      * using ORNL or Chameleon cloud for target platform
+
+**Around the room**
+  * Pat
+      * working to get pyslurm tests running
+      * using DockerRequirement from CWL
+  * Al
+      * getting on darwin and fog
+  * Qiang & Jake
+      * got examples running that were in milestone documentation
+      * Jake will document his scripts and dockerfiles for setting up their test environment
+      * Jake will get things running on group server
+      * Qiang to send thoughts on FY21 cloud milestone
+  * Tim
+      * continue working on BEEStart script
+
+***
+
 ### [Wednesday, April 8, 2020](#20200408)
 **Attendees** - Rusty Davis (rstyd), Pat Grubel (pagrubel), Al McPherson (mcpherson), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
 
