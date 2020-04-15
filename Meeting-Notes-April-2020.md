@@ -8,7 +8,9 @@
   1. NONE
 
 **Discussion**
-  1. 
+  1. BEE docker image - jtronge
+  1. WoWoHa - pagrubel
+  1. pushing to master and public BEE repo - pagrubel
 
 **Around the room**
   * Rusty
