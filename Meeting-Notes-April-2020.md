@@ -1,32 +1,53 @@
 ### [Wednesday, April 15, 2020](#20200415)
-**Attendees** - Rusty Davis (rstyd), Pat Grubel (pagrubel), Al McPherson (mcpherson), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
+**Attendees** - Rusty Davis (rstyd), Pat Grubel (pagrubel), Qiang Guan, Al McPherson (mcpherson), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
 
 **PR Review**
   1. [#143](https://github.com/lanl/BEE_Private/pull/143) (pagrubel) - Fix slurm unit tests
+      * rstyd and trandles-lanl will run tests to confirm, if pass then approve
 
 **Issue Review**
-  1. NONE
+  1. [#144](https://github.com/lanl/BEE_Private/issues/144) (trandles-lanl, mcpherson) - Create VASP Charliecloud container
+      * mcpherson to review past emails with srudin and comment on issue
 
 **Discussion**
   1. BEE docker image - jtronge
+      * README.md on mattermost chat describing use
+      * works at Kent
+      * fedora image
+      * trandles-lanl, pagrubel, mcpherson will test it, provide feedback to jtronge
   1. WoWoHa - pagrubel
+      * WoWoHa 2020 cancelled
+      * will be a weekly "summer seminar series" June - August 2020
+      * BEE will give a talk
   1. pushing to master and public BEE repo - pagrubel
+      * getting closer to public release
+      * need to define criteria for first release (documentation, workflow limitations/supported CWL, etc.)
+      * trandles-lanl will create milestone issue for first public release - target end of FY
+  1. trandles-lanl will create issue for supporting MPI applications using Charliecloud and BEE
 
 **Around the room**
   * Rusty
-
+      * pytest vs. unittest
+      * can run unittest with pytest
+      * pytest has a flask plugin, good support
+      * pytest has better test output, works with doctest (see https://vincent.bernat.ch/en/blog/2019-sustainable-python-script)
   * Pat
-
+      * jtronge test PR #143
+      * Issue #124 - jtronge discuss with pagrubel
   * Al
-
-  * Qiang & Jake
-
+      * working on database refactor
+      * chasing down VASP stuff
+  * Qiang
+      * tasks for jtronge
+      * discuss FY activities with trandles-lanl
+  * Jake
   * Tim
+      * push BEEStart ASAP and let others hack on it
 
 ***
 
 ### [Monday, April 13, 2020](#20200413)
-**Attendees** - Pat Grubel (pagrubel), Al McPherson (mcpherson), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
+**Attendees** - Pat Grubel (pagrubel), Qiang Guan, Al McPherson (mcpherson), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
 
 **Agenda**
 
