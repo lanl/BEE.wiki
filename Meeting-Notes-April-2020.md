@@ -1,3 +1,28 @@
+### [Wednesday, April 15, 2020](#20200415)
+**Attendees** - Rusty Davis (rstyd), Pat Grubel (pagrubel), Al McPherson (mcpherson), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
+
+**PR Review**
+  1. [#143](https://github.com/lanl/BEE_Private/pull/143) (pagrubel) - Fix slurm unit tests
+
+**Issue Review**
+  1. NONE
+
+**Discussion**
+  1. 
+
+**Around the room**
+  * Rusty
+
+  * Pat
+
+  * Al
+
+  * Qiang & Jake
+
+  * Tim
+
+***
+
 ### [Monday, April 13, 2020](#20200413)
 **Attendees** - Pat Grubel (pagrubel), Al McPherson (mcpherson), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
 
