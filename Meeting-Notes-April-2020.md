@@ -1,3 +1,45 @@
+### [Monday, April 20, 2020](#20200420)
+**Attendees** - Rusty David (rstyd), Pat Grubel (pagrubel), Qiang Guan, Al McPherson (mcpherson), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
+
+**Agenda**
+
+**PR Review**
+  1. NONE
+
+**Issue Review**
+  1. NONE
+
+**Discussion (ToDo?)**
+  1. FY21 ECP activities off to L3 for approval, can add more later
+  1. See what OSC is using for a resource manager (qguan)
+  1. Time to define logging standard for BEE (running of the system, not necessarily workflow-specific stuff)
+  1. Start list of what goes into the graph database (e.g. job script as metadata on task node)
+
+**Around the room**
+  * Pat
+      * will fix container name extension issue [#146](https://github.com/lanl/BEE_Private/issues/146)
+      * CWL questions about container runtime options [#148](https://github.com/lanl/BEE_Private/issues/148)
+      * Add debug in TaskManager code
+  * Al
+      * working on database refactor
+      * waiting on trandles-lanl to get VASP container then will write CWL for Sven's workflow
+      * thinking about parser strategy (maybe a hack of ```cwltool```)
+      * will email someone about ```cwltool```
+  * Qiang
+      * almost finished paper describing scheduling algorithms
+      * continue discussion of tasks for Jake - container integration (discuss Wednesday)
+  * Jake
+      * looking at issue 124 (task status reporting)
+      * job-building/script-building to test individual commands in job for success/failure
+  * Tim
+      * wrapping up basic ```BEEStart``` to push to repo
+      * planning activities with Qiang
+  * Rusty
+      * wrapping up ```pytest``` activities
+      * refine REST APIs
+
+***
+
 ### [Wednesday, April 15, 2020](#20200415)
 **Attendees** - Rusty Davis (rstyd), Pat Grubel (pagrubel), Qiang Guan, Al McPherson (mcpherson), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
 
