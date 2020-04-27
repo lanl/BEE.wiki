@@ -1,3 +1,40 @@
+### [Monday, April 27, 2020](#20200427)
+**Attendees** - Pat Grubel (pagrubel), Qiang Guan, Al McPherson (mcpherson), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
+
+**Agenda**
+
+**PR Review**
+  1. [#150](https://github.com/lanl/BEE_Private/pull/150) (trandles-lanl) - Beeconfig 149
+      * pagrubel will test and comment
+ 
+**Issue Review**
+  1. [#139](https://github.com/lanl/BEE_Private/issues/139) (trandles-lanl) - BEEStart: A script to start BEE components
+
+**Discussion (ToDo?)**
+  1. NONE
+
+**Around the room**
+  * Pat
+      * back on BEE this week
+  * Al
+      * ```cwltool``` investigations
+      * waiting on VASP container from trandles
+  * Qiang
+      * scheduler interface
+      * [#143](https://github.com/lanl/BEE_Private/issues/115) (rstyd) - Write spec for Workflow Manager / Placement Engine communication
+      * [#98](https://github.com/lanl/BEE_Private/issues/98) (rstyd) - Develop Bee Scheduler / Placement Engine
+  * Jake
+      * talk to trandles-lanl about BEEStart
+  * Tim
+
+***
+
+### [Wednesday, April 22, 2020](#20200422)
+
+**NO MEETING**
+
+***
+
 ### [Monday, April 20, 2020](#20200420)
 **Attendees** - Rusty David (rstyd), Pat Grubel (pagrubel), Qiang Guan, Al McPherson (mcpherson), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
 
