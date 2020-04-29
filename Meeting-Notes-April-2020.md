@@ -1,5 +1,5 @@
 ### [Wednesday, April 29, 2020](#20200429)
-**Attendees** - Rusty Davis (rstyd), Pat Grubel (pagrubel), Al McPherson (mcpherson), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
+**Attendees** - Rusty Davis (rstyd), Pat Grubel (pagrubel), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
 
 **Agenda**
 
