@@ -1,3 +1,41 @@
+### [Wednesday, April 29, 2020](#20200429)
+**Attendees** - Rusty Davis (rstyd), Pat Grubel (pagrubel), Al McPherson (mcpherson), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
+
+**Agenda**
+
+**PR Review**
+  1. NONE
+
+**Issue Review**
+  1. [146](https://github.com/lanl/BEE_Private/issues/146) - Pat has a fix. Will just check for expected filenames and error out for anything else.
+
+**Discussion (ToDo?)**
+  1. Quincy Wofford starting May 18
+  1. Steven starting June 15
+  1. Things we need to define
+      * (TM) Abstract interface to HPC resource managers (worker) (Slurm, LSF, Torque, PBS, etc.)
+      * (TM) Abstract interface to container runtimes
+          * (TM) Does TM call container interface to build body of job script and then pass that to the resource manager interface, or does the resource manager interface (worker) call the container interface when building a job script?
+      * (WfM/TM) how to run via WSGI (web server gateway interface), usually Nginx or uWSGI
+      * (WfM) Abstract interface to placement engine
+      * (WfM) Resource monitor - what is it, how does it work
+  1. Add ability for parser to handle return codes (https://www.commonwl.org/v1.1/CommandLineTool.html#Execution)
+
+**Around the room**
+  * Pat
+      * container filename extensions
+      * container runtime options
+  * Rusty
+      * pytest continuing
+      * drafting document on possible issues and mitigation strategies
+          * primarily between WfM and TM
+  * Jake
+      * BEEStart
+          * looking at logging
+  * Tim
+
+***
+
 ### [Monday, April 27, 2020](#20200427)
 **Attendees** - Pat Grubel (pagrubel), Qiang Guan, Al McPherson (mcpherson), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
 
