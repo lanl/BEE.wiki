@@ -2,12 +2,14 @@
 **Attendees** - Rusty Davis (rstyd), Qiang Guan (guanxyz), Al McPherson (mcpherson), Pat Grubel (pagrubel), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
 
 **PR Review**
-  1. [152](https://github.com/lanl/BEE_Private/pull/152)(pagrubel) - APPROVED
-  1. [154)(https://github.com/lanl/BEE_Private/pull/154)(pagrubel) - 
+  1. [152](https://github.com/lanl/BEE_Private/pull/152)(pagrubel) - Image extension fix 146
+      * APPROVED
+  1. [154](https://github.com/lanl/BEE_Private/pull/154)(pagrubel) - Parser passes all step hints to the Workflow-153.
 
 **Issue Review**
-  1. [156](https://github.com/lanl/BEE_Private/issues/156)(guanxyz) - MARS
-  1. [155](https://github.com/lanl/BEE_Private/issues/155)(rstyd) - Workflow ID
+  1. [156](https://github.com/lanl/BEE_Private/issues/156)(guanxyz) - 
+Interface Design and Spec (TM to Resource Manager)
+  1. [155](https://github.com/lanl/BEE_Private/issues/155)(rstyd) - Come up with an id scheme for the WFM
 
 **Discussion (ToDo?)**
 
