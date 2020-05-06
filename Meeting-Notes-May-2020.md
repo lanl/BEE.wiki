@@ -6,15 +6,38 @@
 
 **Issue Review**
   1. [155](https://github.com/lanl/BEE_Private/issues/155)(rstyd) - Come up with an id scheme for the WFM
+     Al will look how that impacts the database.
+  2. [156] discussed roles of the components need to add resource monitor and arrow back to WFM from TM
+
 
 **Discussion (ToDo?)**
+   We need to write up a data model. 
+   When we have the database refactor #119, Wiki page: Graph Database Entities.
+      Where's the slurm job id - should be in the task meta data. 
+      There is no schema it is freeform. We can write a utility to spit our the metadata at completion
+      of the workflow.
 
+      Qiang - Do we have a big picture with all the components? 
+ 
 **Around the room**
-  * Rusty
+  * Rusty 
+        for pexpect test, I need to build it into pytest
+        working on WSGI Tim you should be able to have a user run it
+        can we containerize it which should be cleaner
   * Qiang
+        Working on the interface design, looking at Kubernetes design
   * Al
+        Still working on parsing looking at how to get scatter, gather and globbing in the database
+        Also, working on stuff for Steven
   * Pat
+        Separate out the container runtime and maybe the resource manager at the same time
   * Jake
+        Working on BEEstart, debug is working for graph database but not working for TM and WFM
+          Tim - look at stderr and stdout in subprocess attaching
+          
+  * Tim
+        Working on FY21 planning
+        Big Picture will be working on it try to get that out by noon Friday
 
 ***
 
