@@ -1,17 +1,29 @@
 ***
 
 ### [Monday, May 11, 2020](#20200511)
-**Attendees** - 
+**Attendees** - Rusty Davis (rstyd), Al McPherson (mcpherson), Pat Grubel (pagrubel), Jake Tronge (jtronge)
+
 **PR Review**
   1. NONE
 
 **Issue Review**
+  1. NONE
 
 **Discussion (ToDo?)**
-  * 
 
 **Around the room**
-  * ### [Wednesday, May 06, 2020](#20200506)
+  * Rusty
+     * working on uWSGI will use uWSGI itself 
+     * will be editing the TM and WFM code to use that instead of debug Flash server
+  * Jake
+     * working on BEEstart not working with non debug option, trying to figure out why
+     * Rusty's change may help; He will check it out.
+  * Al
+     * working on database redesign and parsing on the side
+  * Pat
+     * abstract container runtime out, maybe work load manager
+
+### [Wednesday, May 06, 2020](#20200506)
 **Attendees** - Rusty Davis (rstyd), Qiang Guan (guanxyz), Al McPherson (mcpherson), Pat Grubel (pagrubel), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
 
 **PR Review**
