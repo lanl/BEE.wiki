@@ -12,9 +12,15 @@
   1. NONE
 
 **Issue Review**
-  1. [Develop an abstract Class for Container Runtime #157](https://github.com/lanl/BEE_Private/issues/157) - 
+  1. [Develop an abstract Class for Container Runtime #157](https://github.com/lanl/BEE_Private/issues/157)(qguanxyz) - 
      - Want to support various runtimes 
      - Have a system vs user configuration
+         For now we will support the user configuration file with Charliecloud as default.
+         In the future we will look through the system configuration after the user configuration.  
+           - A user can override the system configuration.  
+           - Users that want to let the system admins set things up for them can be unaware of setup.  
+      
+
 
 **Around the room**
   * Rusty 
@@ -27,10 +33,10 @@
       * Setup environment on local server and tried out a tutorial 
       * Going to start writing some design documentation
   * Pat
-      * Wowoha - presenting on June 26th
-      * Working on container runtime charliecloud class 
-      * Make sure the unit tests still work
-      * Need to fix configuration file 
+      * WoWoHa - presenting on June 26th, looking for others to contribute
+      * Working on container runtime charliecloud class, have a working version
+        * Make sure the unit tests still work
+        * Need to add using configuration file 
   * Jake
       * Working on the BEEStart code
       * Fixed a few issues Tim/Rusty addressed
