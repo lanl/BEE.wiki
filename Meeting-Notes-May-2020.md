@@ -1,3 +1,36 @@
+
+### [Wednesday, May 13, 2020](#20200513)
+**Attendees** - Rusty Davis (rstyd), Qiang Guan (guanxyz), Al McPherson (mcpherson), Pat Grubel (pagrubel), Jake Tronge (jtronge)
+
+**Announcements**
+
+   * Quincy will be joining us starting Monday.
+   * Wiki
+  
+**PR Review**
+  1. NONE
+
+**Issue Review**
+  1. []()() - 
+
+**Discussion (ToDo?)**
+  * 
+ 
+**Around the room**
+  * Rusty 
+      * 
+  * Qiang
+      *
+  * Al
+      * 
+  * Pat
+      * 
+  * Jake
+      * 
+
+***
+
+
 ***
 
 ### [Monday, May 11, 2020](#20200511)
@@ -22,6 +55,8 @@
      * working on database redesign and parsing on the side
   * Pat
      * abstract container runtime out, maybe work load manager
+
+***
 
 ### [Wednesday, May 06, 2020](#20200506)
 **Attendees** - Rusty Davis (rstyd), Qiang Guan (guanxyz), Al McPherson (mcpherson), Pat Grubel (pagrubel), Tim Randles (trandles-lanl), Jake Tronge (jtronge)
