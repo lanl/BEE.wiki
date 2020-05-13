@@ -5,29 +5,39 @@
 **Announcements**
 
    * Quincy will be joining us starting Monday.
-   * Wiki
-  
+   * Losing Paid Github access
+     * Losing wiki and multiple reviewers with the private repo. Perhaps we could switch to a public repo? 
+      
 **PR Review**
   1. NONE
 
 **Issue Review**
-  1. []()() - 
+  1. [Develop an abstract Class for Container Runtime #157](https://github.com/lanl/BEE_Private/issues/157) - 
+     - Want to support various runtimes 
+     - Have a system vs user configuration
 
-**Discussion (ToDo?)**
-  * 
- 
 **Around the room**
   * Rusty 
-      * 
+      * Continuing work on uWSGI 
+      * Looking at Jake's code
+      * PR for the integration test 
   * Qiang
-      *
-  * Al
-      * 
+      * Looking at Kubernetes for ideas on how to implement the orchestrator
+      * Read through the documentation for Kubernetes (REST APIs) 
+      * Setup environment on local server and tried out a tutorial 
+      * Going to start writing some design documentation
   * Pat
-      * 
+      * Wowoha - presenting on June 26th
+      * Working on container runtime charliecloud class 
+      * Make sure the unit tests still work
+      * Need to fix configuration file 
   * Jake
-      * 
-
+      * Working on the BEEStart code
+      * Fixed a few issues Tim/Rusty addressed
+  * Al 
+      * Working on database redesign
+      * Writing scripts to test new nodes/relationships
+      * Figuring out how to possibly work with Steven 
 ***
 
 
