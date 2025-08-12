@@ -1,5 +1,0 @@
-Containerized Application Workflows using the Build and Execution Environment (BEE).
-
-The Build and Execution Environment (BEE) runtime framework allows users to run containerized HPC applications as a workflow across HPC and cloud platforms without modification, providing reuse and portability. This talk will introduce the present workflow capabilities and performance of BEE, projected capabilities, and an evaluation of workflow languages towards implementation in BEE.
-
-
